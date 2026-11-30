@@ -54,7 +54,7 @@ We have designed the application to be fast, reliable, and incredibly easy to us
 
 ### 🔗 Ready to download your media?
 
-[![Get App](https://img.shields.io/badge/📥_GET_APP-1A2A6C?style=for-the-badge&logoColor=white)](https://share.google/fdf5GL8vxX0Yy05zm)
+[![Get App](https://img.shields.io/badge/📥_GET_APP-1A2A6C?style=for-the-badge&logoColor=white)](https://share.google/U82nuIdk7tult0ufu)
 
 </div>
 
@@ -85,7 +85,7 @@ Once the app launches, you can paste any social media URL into the input field. 
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-00C9FF?style=for-the-badge&logoColor=black)](https://share.google/fdf5GL8vxX0Yy05zm)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-00C9FF?style=for-the-badge&logoColor=black)](https://share.google/U82nuIdk7tult0ufu)
 
 </div>
 
@@ -148,7 +148,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start downloading today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/fdf5GL8vxX0Yy05zm)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/U82nuIdk7tult0ufu)
 
 <sub>Crafted with precision and ❤️ by the Social Media Downloader Desktop App community</sub>
 
